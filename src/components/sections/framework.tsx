@@ -35,7 +35,7 @@ export function Framework() {
           <div
             role="tablist"
             aria-label="Hajj savings framework"
-            className="mx-auto flex w-full flex-col gap-2 rounded-3xl border border-border bg-white p-2 shadow-luxe sm:w-fit sm:flex-row sm:rounded-full"
+            className="flex w-full flex-col gap-2 rounded-3xl border border-border bg-white p-2 shadow-luxe sm:w-fit sm:flex-row sm:rounded-full"
           >
             {FRAMEWORK_TABS.map((tab) => {
               const Icon = tab.icon;

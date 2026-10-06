@@ -174,19 +174,19 @@ export function JourneySwitch({ className }: { className?: string }) {
         )}
         aria-hidden="true"
       />
-      <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-between sm:gap-6">
-        <div className="text-center sm:text-left">
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between sm:gap-8">
+        <div className="min-w-0 sm:max-w-xl">
           <p className="text-xs font-extrabold tracking-[0.24em] text-ember-deep uppercase">
             I am going for
           </p>
-          <p className="mt-1.5 flex items-center justify-center gap-2 font-serif text-xl text-cocoa sm:justify-start">
+          <p className="mt-1.5 flex items-center gap-2 font-serif text-xl text-cocoa">
             <Icon className="size-4.5 text-ember-deep" aria-hidden="true" />
             {meta.label}
           </p>
+          <AnimateSwapText text={meta.hint} />
         </div>
-        <JourneyToggle />
+        <JourneyToggle className="shrink-0" />
       </div>
-      <AnimateSwapText text={meta.hint} />
     </div>
   );
 }
@@ -198,7 +198,7 @@ function AnimateSwapText({ text }: { text: string }) {
       initial={{ opacity: 0, y: 6 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.3 }}
-      className="mt-4 border-t border-sun/30 pt-4 text-center text-sm leading-relaxed text-cocoa/70 sm:text-left"
+      className="mt-1.5 text-sm leading-relaxed text-cocoa/70"
     >
       {text}
     </motion.p>

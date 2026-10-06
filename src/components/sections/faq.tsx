@@ -63,7 +63,22 @@ export function Faq() {
       <div className="pointer-events-none absolute inset-0 -z-10 bg-ivory/60" />
 
       <div className="mx-auto w-full max-w-4xl px-4 sm:px-6 lg:px-8">
-        <Reveal delay={0.1} className="mt-2">
+        <Reveal>
+          <div className="mb-7">
+            <p className="text-xs font-semibold tracking-[0.28em] text-gold-deep uppercase">
+              Frequently asked
+            </p>
+            <h2 className="mt-3 font-serif text-2xl leading-tight text-night sm:text-3xl">
+              The seven questions people ask before ordering
+            </h2>
+            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
+              Short answers first — open any row for the full detail. If yours is not
+              here, contact us and we will answer the same day.
+            </p>
+          </div>
+        </Reveal>
+
+        <Reveal delay={0.1}>
           <div className="rounded-3xl border border-border bg-white p-5 shadow-luxe sm:p-7">
             <Accordion type="single" collapsible className="w-full">
               {FAQS.map((faq, i) => (

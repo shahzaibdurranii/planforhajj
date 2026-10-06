@@ -31,7 +31,7 @@ export default function GuidePage() {
             <span className="text-gradient-gold italic">rite by rite</span>
           </>
         }
-        intro="Every pillar, every day, every sunnah — written so you can read it once at home and walk the whole pilgrimage from memory."
+        intro="Pillars, all six days, sunnats, duas and the ten mistakes that void the rite — switch between Hajj and Umrah at any point on the page."
         image="/images/kaaba-hajj.jpg"
         alt="Pilgrims circling the Kaaba during Hajj"
         current="Guide"

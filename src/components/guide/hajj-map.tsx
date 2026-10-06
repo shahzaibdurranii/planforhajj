@@ -55,7 +55,7 @@ const P = {
 
 /** Real walking distances, from the Saudi Ministry of Hajj figures. */
 const DISTANCES = [
-  { from: "Haram", to: "Mina", km: 5, x: 320, y: 176 },
+  { from: "Haram", to: "Mina", km: 5, x: 292, y: 176 },
   { from: "Haram", to: "Muzdalifah", km: 12, x: 470, y: 300 },
   { from: "Haram", to: "Arafah", km: 20, x: 640, y: 470 },
   { from: "Mina", to: "Arafah", km: 10, x: 800, y: 330 },
@@ -92,18 +92,19 @@ const STEPS: Step[] = [
 
 function useTents() {
   return useMemo(() => {
-    let seed = 20260912;
-    const rnd = () => {
-      seed = (seed * 1103515245 + 12345) % 2147483648;
-      return seed / 2147483648;
+    const rnd = (n: number) => {
+      const x = Math.sin(n * 127.1 + 311.7) * 43758.5453;
+      return x - Math.floor(x);
     };
+    const r2 = (v: number) => Math.round(v * 100) / 100;
     const out: { cx: number; cy: number; s: number; tint: string }[] = [];
     for (let i = 0; i < 58; i += 1) {
       const t = i / 57;
-      const cx = 402 + t * 296 + (rnd() - 0.5) * 16;
-      const cy = 224 + Math.sin(t * 2.6) * 9 + (rnd() - 0.5) * 30;
-      const s = 6.5 + rnd() * 3;
-      const tint = rnd() > 0.78 ? "#f0a868" : rnd() > 0.5 ? "#e8dcc2" : "#fff6e9";
+      const cx = r2(402 + t * 296 + (rnd(i + 1) - 0.5) * 16);
+      const cy = r2(224 + Math.sin(t * 2.6) * 9 + (rnd(i + 59) - 0.5) * 30);
+      const s = r2(6.5 + rnd(i + 117) * 3);
+      const shade = rnd(i + 233);
+      const tint = shade > 0.78 ? "#f0a868" : shade > 0.5 ? "#e8dcc2" : "#fff6e9";
       out.push({ cx, cy, s, tint });
     }
     return out;
@@ -286,7 +287,7 @@ export function HajjMap({ className }: { className?: string }) {
             <rect x={-34} y={26} width={68} height={22} rx={8} fill="#e8bd8c" stroke="#a8763c" strokeWidth={2.5} />
           </g>
           <text
-            x={262}
+            x={274}
             y={62}
             fontSize={17}
             fontWeight={800}
@@ -420,7 +421,7 @@ export function HajjMap({ className }: { className?: string }) {
               strokeDasharray="2 12"
             />
             <text
-              x={744}
+              x={806}
               y={232}
               fontSize={15}
               fontWeight={800}
@@ -446,10 +447,12 @@ export function HajjMap({ className }: { className?: string }) {
               <rect x={-7} y={-18} width={14} height={6} rx={3} fill="#5b3f7a" />
             </g>
             {/* two pilgrims asleep on mats */}
-            {[
-              [-6, 20, "#e8dcc2"],
-              [22, 24, "#f0a868"],
-            ].map(([x, y, c], i) => (
+            {(
+              [
+                [-6, 20, "#e8dcc2"],
+                [22, 24, "#f0a868"],
+              ] as [number, number, string][]
+            ).map(([x, y, c], i) => (
               <g key={i} transform={`translate(${x} ${y})`}>
                 <rect x={-24} y={-6} width={48} height={11} rx={5} fill={c} />
                 <circle cx={-16} cy={-2} r={6} fill="#e8b98d" />
@@ -498,7 +501,7 @@ export function HajjMap({ className }: { className?: string }) {
           <g fill="none" strokeLinecap="round">
             {/* miqat -> haram */}
             <path
-              d="M172 60 C 168 96, ${P.kaaba[0]} 96, ${P.kaaba[0]} ${P.kaaba[1] - 66}"
+              d={`M172 60 C 168 96, ${P.kaaba[0]} 96, ${P.kaaba[0]} ${P.kaaba[1] - 66}`}
               stroke="#0e9a92"
               strokeWidth={4}
               strokeDasharray="2 13"
@@ -539,10 +542,10 @@ export function HajjMap({ className }: { className?: string }) {
           </g>
 
           {/* ============ place names ============ */}
-          <PlaceLabel x={P.kaaba[0]} y={P.kaaba[1] - 78}>
+          <PlaceLabel x={P.kaaba[0]} y={P.kaaba[1] + 110}>
             Masjid al-Haram
           </PlaceLabel>
-          <PlaceLabel x={546} y={188} size={19}>
+          <PlaceLabel x={662} y={184} size={19}>
             Mina
           </PlaceLabel>
           <PlaceLabel x={P.muzdalifah[0]} y={P.muzdalifah[1] - 52} size={19}>

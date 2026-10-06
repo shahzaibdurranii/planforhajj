@@ -20,23 +20,27 @@ export function Shop() {
 
       <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal y={14}>
-          <Tabs
-            value={category}
-            onValueChange={(value) => setCategory(value as CategoryId)}
-            className="items-center"
-          >
-            <TabsList className="mx-auto h-auto w-fit flex-wrap gap-1 rounded-full bg-ivory p-1.5">
-              {CATEGORIES.map((option) => (
-                <TabsTrigger
-                  key={option.id}
-                  value={option.id}
-                  className="rounded-full px-4 py-2 text-sm data-active:bg-forest data-active:text-white"
-                >
-                  {option.label}
-                </TabsTrigger>
-              ))}
-            </TabsList>
-          </Tabs>
+          <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-3">
+            <Tabs
+              value={category}
+              onValueChange={(value) => setCategory(value as CategoryId)}
+            >
+              <TabsList className="h-auto w-fit flex-wrap gap-1 rounded-full bg-ivory p-1.5">
+                {CATEGORIES.map((option) => (
+                  <TabsTrigger
+                    key={option.id}
+                    value={option.id}
+                    className="rounded-full px-4 py-2 text-sm data-active:bg-forest data-active:text-white"
+                  >
+                    {option.label}
+                  </TabsTrigger>
+                ))}
+              </TabsList>
+            </Tabs>
+            <p className="text-sm font-semibold text-muted-foreground">
+              {visible.length} {visible.length === 1 ? "product" : "products"}
+            </p>
+          </div>
         </Reveal>
 
         <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">

@@ -28,7 +28,7 @@ export default function AgenciesPage() {
             <span className="text-gradient-gold italic">before you pay</span>
           </>
         }
-        intro="Six licensed operators, three price tiers each, and the questions that actually decide which package is right for you."
+        intro="Six operators and thirteen packages side by side — the price range, what each tier changes, and the questions that expose a weak deal."
         image="/images/kaaba-hero.jpg"
         alt="Pilgrims circling the Kaaba at night"
         current="Agencies"

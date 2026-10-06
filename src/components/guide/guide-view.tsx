@@ -142,7 +142,7 @@ function PillarCard({ rite, index }: { rite: Rite; index: number }) {
 
   return (
     <Reveal>
-      <article className="clay overflow-hidden rounded-4xl border border-sun/40">
+      <article className="clay rounded-4xl border border-sun/40">
         <div className="grid gap-6 p-6 sm:p-8 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-10">
           <div className="lg:sticky lg:top-28 lg:self-start">
             <div className="flex flex-wrap items-center gap-3">
@@ -196,26 +196,19 @@ function PillarCard({ rite, index }: { rite: Rite; index: number }) {
 
 function DayTimeline({ days }: { days: GuideDay[] }) {
   return (
-    <ol className="relative grid gap-10 lg:gap-14">
+    <ol className="relative grid gap-8 sm:gap-10">
       {/* the trail */}
       <div
-        className="pointer-events-none absolute top-6 bottom-6 left-[1.55rem] w-1.5 rounded-full bg-gradient-to-b from-sun via-ember to-berry lg:left-1/2 lg:-translate-x-1/2"
+        className="pointer-events-none absolute top-6 bottom-6 left-[1.55rem] w-1.5 rounded-full bg-gradient-to-b from-sun via-ember to-berry"
         aria-hidden="true"
       />
       {days.map((day, i) => (
-        <li key={day.id} id={day.id} className="relative scroll-mt-32 pl-16 lg:pl-0">
-          <span className="toyo absolute top-0 left-0 grid size-12 place-items-center rounded-full bg-gradient-to-b from-[#ffe08a] to-sun font-display text-xl font-extrabold text-cocoa [--toyo-base:#e2a413] lg:left-1/2 lg:-translate-x-1/2">
+        <li key={day.id} id={day.id} className="relative scroll-mt-32 pl-16">
+          <span className="toyo absolute top-0 left-0 grid size-12 place-items-center rounded-full bg-gradient-to-b from-[#ffe08a] to-sun font-display text-xl font-extrabold text-cocoa [--toyo-base:#e2a413]">
             {i + 1}
           </span>
 
-          <Reveal
-            delay={0.05}
-            className={
-              i % 2 === 1
-                ? "lg:ml-auto lg:w-[calc(50%-2.5rem)]"
-                : "lg:mr-auto lg:w-[calc(50%-2.5rem)]"
-            }
-          >
+          <Reveal delay={0.05} className="max-w-4xl">
             <article className="clay rounded-4xl border border-sun/40 p-6 sm:p-7">
               <div className="flex flex-wrap items-center gap-2">
                 <span className="rounded-full bg-plum px-3 py-1 text-[0.65rem] font-extrabold tracking-[0.1em] text-sun uppercase">
@@ -512,13 +505,23 @@ function GuideBody() {
                     >
                       <div className="flex gap-3">
                         <TriangleAlert className="mt-0.5 size-4 shrink-0 text-berry" aria-hidden="true" />
-                        <p className="text-sm leading-relaxed text-cocoa/65">{mistake.wrong}</p>
+                        <div className="min-w-0">
+                          <span className="mb-1 block text-[0.6rem] font-extrabold tracking-[0.16em] text-berry-deep uppercase sm:hidden">
+                            What people do
+                          </span>
+                          <p className="text-sm leading-relaxed text-cocoa/65">{mistake.wrong}</p>
+                        </div>
                       </div>
                       <div className="flex gap-3">
                         <Check className="mt-0.5 size-4 shrink-0 text-tide-deep" strokeWidth={3} aria-hidden="true" />
-                        <p className="text-sm leading-relaxed font-bold text-cocoa">
-                          {mistake.right}
-                        </p>
+                        <div className="min-w-0">
+                          <span className="mb-1 block text-[0.6rem] font-extrabold tracking-[0.16em] text-tide-deep uppercase sm:hidden">
+                            What to do instead
+                          </span>
+                          <p className="text-sm leading-relaxed font-bold text-cocoa">
+                            {mistake.right}
+                          </p>
+                        </div>
                       </div>
                     </li>
                   ))}

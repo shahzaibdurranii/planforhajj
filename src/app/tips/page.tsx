@@ -28,7 +28,7 @@ export default function TipsPage() {
             <span className="text-gradient-gold italic">Never that.</span>
           </>
         }
-        intro="Half of these are about your body and your money. The other half are about your character. Read them at home, not in the crowd."
+        intro="Twenty-five do's, twenty-two don'ts, and the reason behind each one — best read before you fly, not in the crowd."
         image="/images/tasbih.jpg"
         alt="Tasbih prayer beads resting on a table"
         current="Tips"

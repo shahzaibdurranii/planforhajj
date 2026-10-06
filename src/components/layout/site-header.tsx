@@ -495,7 +495,6 @@ export function SiteHeader() {
               ))}
 
               <Link
-              <Link
                 href="/contact"
                 onClick={() => setOpen(false)}
                 className="col-span-2 mt-1 flex min-h-14 items-center justify-center gap-2 rounded-3xl bg-gradient-to-b from-[#ffe08a] to-sun text-sm font-extrabold text-cocoa active:brightness-95"

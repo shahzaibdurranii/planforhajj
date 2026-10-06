@@ -27,7 +27,7 @@ export default function ChecklistPage() {
             <span className="text-gradient-gold italic">in one list</span>
           </>
         }
-        intro="Documents, ihram, medicines, the things Mina needs and the things you forget. Tick items off as you pack — your progress stays on your device."
+        intro="Documents, ihram, medicines, and the things you only realise you forgot on day three — seventy-one items sorted by the bag they go in."
         image="/images/masjid-an-nabawi.jpg"
         alt="The Prophet's Mosque in Madinah"
         current="Checklist"
