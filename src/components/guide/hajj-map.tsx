@@ -626,7 +626,7 @@ export function HajjMap({ className }: { className?: string }) {
 function RiteSequence() {
   return (
     <div className="mt-5 rounded-4xl border border-sun/45 bg-white/85 p-5 shadow-pop">
-      <p className="text-[0.62rem] font-extrabold tracking-[0.2em] text-ember-deep uppercase">
+      <p className="text-[0.68rem] font-extrabold tracking-[0.2em] text-ember-deep uppercase">
         The twelve rites, in order
       </p>
       <ol className="mt-3 grid gap-1.5 sm:grid-cols-2 lg:grid-cols-3">
@@ -712,7 +712,7 @@ function Legend() {
                   <span className="font-serif text-[0.95rem] font-bold text-cocoa">
                     {place.name}
                   </span>
-                  <span className="rounded-full bg-plum px-2 py-0.5 text-[0.6rem] font-extrabold text-sun">
+                  <span className="rounded-full bg-plum px-2 py-0.5 text-[0.68rem] font-extrabold text-sun">
                     {place.day}
                   </span>
                 </span>

@@ -70,7 +70,7 @@ function FilterBar({ filter, onChange }: { filter: Filter; onChange: (f: Filter)
             role="radio"
             aria-checked={selected}
             onClick={() => onChange(option.id)}
-            className={`flex-1 rounded-full px-4 py-2 text-xs font-bold whitespace-nowrap transition-colors outline-none focus-visible:ring-3 focus-visible:ring-sun/60 sm:flex-none ${
+            className={`flex-1 rounded-full px-4 py-2.5 text-xs font-bold whitespace-nowrap transition-colors outline-none focus-visible:ring-3 focus-visible:ring-sun/60 sm:flex-none ${
               selected
                 ? "bg-gradient-to-b from-[#ffe08a] to-sun text-cocoa"
                 : "text-cocoa/55 hover:bg-sand/60 hover:text-tide-deep"

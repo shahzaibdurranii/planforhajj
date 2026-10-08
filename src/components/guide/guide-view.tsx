@@ -63,19 +63,19 @@ function SectionNav() {
       aria-label="Guide sections"
       className="sticky top-16 z-30 border-y border-border/60 bg-cream/85 backdrop-blur-md"
     >
-      <div className="mx-auto flex w-full max-w-7xl items-center gap-1 overflow-x-auto px-4 py-2 sm:px-6 lg:px-8">
+      <div className="mx-auto flex w-full max-w-7xl items-center gap-1 overflow-x-auto px-4 py-1 sm:px-6 lg:px-8">
         {SECTIONS.map((section) => (
           <a
             key={section.id}
             href={`#${section.id}`}
-            className="shrink-0 rounded-full px-3.5 py-1.5 text-xs font-bold text-cocoa/65 transition-colors hover:bg-sun/25 hover:text-cocoa"
+            className="shrink-0 rounded-full px-3.5 py-2.5 text-xs font-bold text-cocoa/65 transition-colors hover:bg-sun/25 hover:text-cocoa"
           >
             {section.label}
           </a>
         ))}
         <Link
           href="/checklist"
-          className="ml-auto hidden shrink-0 items-center gap-1.5 rounded-full bg-plum px-3.5 py-1.5 text-xs font-bold text-sun transition-colors hover:bg-plum-light sm:inline-flex"
+          className="ml-auto hidden shrink-0 items-center gap-1.5 rounded-full bg-plum px-3.5 py-2.5 text-xs font-bold text-sun transition-colors hover:bg-plum-light sm:inline-flex"
         >
           Packing checklist
           <ArrowRight className="size-3.5" aria-hidden="true" />
@@ -266,7 +266,7 @@ function DuaCard({ dua }: { dua: Dua }) {
       <article className="clay-plum flex h-full flex-col overflow-hidden rounded-3xl border border-sun/25">
         <div className="relative px-5 py-5">
           <div className="pointer-events-none absolute inset-0 bg-lattice-warm opacity-40" />
-          <p className="relative text-[0.62rem] font-extrabold tracking-[0.16em] text-sun uppercase">
+          <p className="relative text-[0.68rem] font-extrabold tracking-[0.16em] text-sun uppercase">
             {dua.occasion}
           </p>
           <p dir="rtl" lang="ar" className="relative mt-3 font-serif text-lg leading-[2] text-white">
@@ -332,7 +332,7 @@ function GuideBody() {
                 {intro.intro}
               </p>
 
-              <div className="mt-8 flex flex-wrap gap-2.5">
+              <div className="mt-8 grid grid-cols-2 gap-2.5 sm:flex sm:flex-wrap">
                 {intro.stats.map((stat) => (
                   <SoftPill key={stat.label} className="gap-2 px-4 py-2">
                     <span className="font-serif text-lg text-ember-deep">{stat.value}</span>
@@ -506,7 +506,7 @@ function GuideBody() {
                       <div className="flex gap-3">
                         <TriangleAlert className="mt-0.5 size-4 shrink-0 text-berry" aria-hidden="true" />
                         <div className="min-w-0">
-                          <span className="mb-1 block text-[0.6rem] font-extrabold tracking-[0.16em] text-berry-deep uppercase sm:hidden">
+                          <span className="mb-1 block text-[0.68rem] font-extrabold tracking-[0.16em] text-berry-deep uppercase sm:hidden">
                             What people do
                           </span>
                           <p className="text-sm leading-relaxed text-cocoa/65">{mistake.wrong}</p>
@@ -515,7 +515,7 @@ function GuideBody() {
                       <div className="flex gap-3">
                         <Check className="mt-0.5 size-4 shrink-0 text-tide-deep" strokeWidth={3} aria-hidden="true" />
                         <div className="min-w-0">
-                          <span className="mb-1 block text-[0.6rem] font-extrabold tracking-[0.16em] text-tide-deep uppercase sm:hidden">
+                          <span className="mb-1 block text-[0.68rem] font-extrabold tracking-[0.16em] text-tide-deep uppercase sm:hidden">
                             What to do instead
                           </span>
                           <p className="text-sm leading-relaxed font-bold text-cocoa">

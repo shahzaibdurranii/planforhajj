@@ -25,7 +25,7 @@ export function MadinahCard() {
         />
       </div>
       <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6">
-        <p className="text-[0.62rem] font-semibold tracking-[0.28em] text-gold-light uppercase">
+        <p className="text-[0.68rem] font-semibold tracking-[0.28em] text-gold-light uppercase">
           Madinah Munawwarah
         </p>
         <p className="mt-1.5 font-serif text-xl text-white sm:text-2xl">

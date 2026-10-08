@@ -140,7 +140,7 @@ function ChecklistBody() {
                         {intro.stats.map((stat) => (
                           <div key={stat.label} className="text-center">
                             <p className="font-serif text-xl text-sun">{stat.value}</p>
-                            <p className="mt-0.5 text-[0.6rem] font-extrabold tracking-[0.12em] text-white/55 uppercase">
+                            <p className="mt-0.5 text-[0.68rem] font-extrabold tracking-[0.12em] text-white/55 uppercase">
                               {stat.label}
                             </p>
                           </div>
@@ -172,7 +172,7 @@ function ChecklistBody() {
                           </ClayBadge>
                         )}
                         <div className="min-w-0 flex-1">
-                          <p className="text-[0.6rem] font-extrabold tracking-[0.18em] text-ember-deep uppercase">
+                          <p className="text-[0.68rem] font-extrabold tracking-[0.18em] text-ember-deep uppercase">
                             {category.kicker}
                           </p>
                           <h3 className="mt-1 font-serif text-xl text-cocoa">{category.title}</h3>
@@ -222,7 +222,7 @@ function ChecklistBody() {
                                   >
                                     {item.label}
                                     {item.essential ? (
-                                      <span className="inline-flex items-center gap-1 rounded-full bg-ember/15 px-1.5 py-0.5 text-[0.58rem] font-extrabold tracking-[0.08em] text-ember-deep uppercase">
+                                      <span className="inline-flex items-center gap-1 rounded-full bg-ember/15 px-1.5 py-0.5 text-[0.68rem] font-extrabold tracking-[0.08em] text-ember-deep uppercase">
                                         <Star className="size-2.5 fill-current" aria-hidden="true" />
                                         Essential
                                       </span>

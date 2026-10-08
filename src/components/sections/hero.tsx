@@ -27,7 +27,7 @@ function BoxPreview() {
           <div className="relative">
             <div className="flex items-start justify-between gap-4">
               <div>
-                <p className="text-[0.6rem] font-extrabold tracking-[0.26em] text-sun uppercase">
+                <p className="text-[0.68rem] font-extrabold tracking-[0.26em] text-sun uppercase">
                   Physical savings tracker
                 </p>
                 <h3 className="mt-1.5 font-serif text-2xl text-white sm:text-[1.65rem]">
@@ -70,7 +70,7 @@ function BoxPreview() {
 
             <div className="mt-5 grid grid-cols-2 gap-3">
               <div className="rounded-xl border border-sun/20 bg-white/8 px-3 py-2.5">
-                <p className="text-[0.6rem] font-extrabold tracking-[0.18em] text-white/65 uppercase">
+                <p className="text-[0.68rem] font-extrabold tracking-[0.18em] text-white/65 uppercase">
                   Sealed
                 </p>
                 <p className="mt-0.5 flex items-center gap-1.5 text-sm font-bold text-white">
@@ -79,7 +79,7 @@ function BoxPreview() {
                 </p>
               </div>
               <div className="rounded-xl border border-sun/20 bg-white/8 px-3 py-2.5">
-                <p className="text-[0.6rem] font-extrabold tracking-[0.18em] text-white/65 uppercase">
+                <p className="text-[0.68rem] font-extrabold tracking-[0.18em] text-white/65 uppercase">
                   Target
                 </p>
                 <p className="mt-0.5 text-sm font-bold text-white">PKR 1,300,000</p>

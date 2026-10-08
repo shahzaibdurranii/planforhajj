@@ -47,10 +47,10 @@ function ChapterIndex() {
                 {chapter.index}
               </span>
               <span className="min-w-0 flex-1">
-                <span className="block text-[0.6rem] font-bold tracking-[0.2em] text-white/50 uppercase">
+                <span className="block text-[0.68rem] font-bold tracking-[0.2em] text-white/50 uppercase">
                   {chapter.kicker}
                 </span>
-                <span className="mt-0.5 block truncate text-sm font-medium text-white">
+                <span className="mt-1 block text-sm leading-snug font-medium text-white">
                   {chapter.title}
                 </span>
               </span>

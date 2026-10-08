@@ -57,7 +57,7 @@ export function SiteFooter() {
                   href={social.href}
                   target="_blank"
                   rel="noreferrer noopener"
-                  className="rounded-full border border-sun/25 px-3 py-1.5 text-xs font-medium text-white/70 transition-colors hover:border-sun/60 hover:text-sun"
+                  className="inline-block rounded-full border border-sun/25 px-4 py-2.5 text-xs font-medium text-white/70 transition-colors hover:border-sun/60 hover:text-sun"
                 >
                   {social.label}
                 </a>
@@ -69,12 +69,12 @@ export function SiteFooter() {
             <h3 className="text-xs font-semibold tracking-[0.24em] text-sun uppercase">
               Plan Your Journey
             </h3>
-            <ul className="mt-4 space-y-2.5">
+            <ul className="mt-3 space-y-1">
               {FOOTER_JOURNEY_NAV.map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-sm text-white/75 transition-colors hover:text-sun"
+                    className="inline-block py-2 text-sm text-white/75 transition-colors hover:text-sun"
                   >
                     {link.label}
                   </Link>
@@ -87,12 +87,12 @@ export function SiteFooter() {
             <h3 className="text-xs font-semibold tracking-[0.24em] text-sun uppercase">
               Explore
             </h3>
-            <ul className="mt-4 space-y-2.5">
+            <ul className="mt-3 space-y-1">
               {FOOTER_NAV.map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-sm text-white/70 transition-colors hover:text-sun"
+                    className="inline-block py-2 text-sm text-white/70 transition-colors hover:text-sun"
                   >
                     {link.label}
                   </Link>
@@ -108,7 +108,7 @@ export function SiteFooter() {
             <ul className="mt-4 space-y-3 text-sm text-white/70">
               <li className="flex items-start gap-2.5">
                 <Phone className="mt-0.5 size-4 shrink-0 text-sun" aria-hidden="true" />
-                <a href="tel:+923001234567" className="transition-colors hover:text-sun">
+                <a href="tel:+923001234567" className="inline-block py-2 transition-colors hover:text-sun">
                   +92 300 123 4567
                 </a>
               </li>
@@ -116,7 +116,7 @@ export function SiteFooter() {
                 <Mail className="mt-0.5 size-4 shrink-0 text-sun" aria-hidden="true" />
                 <a
                   href="mailto:orders@niyyah.pk"
-                  className="break-all transition-colors hover:text-sun"
+                  className="inline-block py-2 break-all transition-colors hover:text-sun"
                 >
                   orders@niyyah.pk
                 </a>

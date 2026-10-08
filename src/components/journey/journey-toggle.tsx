@@ -18,7 +18,6 @@ export interface JourneyMeta {
   id: Journey;
   label: string;
   hint: string;
-  duration: string;
   icon: LucideIcon;
 }
 
@@ -26,15 +25,13 @@ export const JOURNEYS: Record<Journey, JourneyMeta> = {
   hajj: {
     id: "hajj",
     label: "Hajj",
-    hint: "The annual pilgrimage — 5 to 6 days in Mina, Arafah and Muzdalifah.",
-    duration: "5–6 days",
+    hint: "The annual pilgrimage — the journey every able Muslim plans for once in a lifetime.",
     icon: Footprints,
   },
   umrah: {
     id: "umrah",
     label: "Umrah",
-    hint: "The lesser pilgrimage — a short, year-round journey you can repeat.",
-    duration: "2–3 hours",
+    hint: "The lesser pilgrimage — a shorter journey you can make at any time of year.",
     icon: Sparkles,
   },
 };
@@ -117,7 +114,7 @@ export function JourneyToggle({ className, size = "lg" }: JourneyToggleProps) {
             onClick={() => setJourney(id)}
             className={cn(
               "group relative flex flex-1 items-center justify-center gap-2 rounded-full font-extrabold whitespace-nowrap transition-colors outline-none focus-visible:ring-3 focus-visible:ring-sun/60 sm:flex-none",
-              large ? "px-6 py-3 text-sm" : "px-3.5 py-1.5 text-xs",
+              large ? "px-6 py-3 text-sm" : "px-3.5 py-2.5 text-xs",
               selected ? "text-cocoa" : "text-cocoa/60 hover:text-cocoa",
             )}
           >
@@ -137,14 +134,6 @@ export function JourneyToggle({ className, size = "lg" }: JourneyToggleProps) {
               aria-hidden="true"
             />
             <span className="relative">{option.label}</span>
-            <span
-              className={cn(
-                "relative rounded-full px-2 py-0.5 text-[0.62rem] font-bold",
-                selected ? "bg-ember/20 text-ember-deep" : "bg-tide/12 text-tide-deep",
-              )}
-            >
-              {option.duration}
-            </span>
           </button>
         );
       })}

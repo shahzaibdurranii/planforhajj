@@ -122,7 +122,7 @@ function TierPanel({ tier, featured }: { tier: PackageTier; featured?: boolean }
         type="button"
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
-        className="mt-4 inline-flex items-center gap-1.5 text-xs font-bold text-tide-deep transition-colors hover:text-tide-deep-light"
+        className="mt-3 -mb-1 inline-flex min-h-9 items-center gap-1.5 py-2.5 text-xs font-bold text-tide-deep transition-colors hover:text-tide-deep-light"
       >
         {open ? "Hide inclusions" : `What is included (${tier.inclusions.length})`}
         <ChevronDown
@@ -171,7 +171,7 @@ function AgencyCard({ agency, isHajj }: { agency: TravelAgency; isHajj: boolean 
             {agency.badges.map((badge) => (
               <span
                 key={badge}
-                className="rounded-full border border-ember/35 bg-ember/12 px-2.5 py-0.5 text-[0.62rem] font-bold tracking-[0.08em] text-sun uppercase"
+                className="rounded-full border border-ember/35 bg-ember/12 px-2.5 py-0.5 text-[0.68rem] font-bold tracking-[0.08em] text-sun uppercase"
               >
                 {badge}
               </span>
@@ -269,10 +269,10 @@ function AgenciesBody() {
                     <p className="text-[0.65rem] font-bold tracking-[0.2em] text-ember-deep uppercase">
                       Price range on this page
                     </p>
-                    <p className="mt-2 font-serif text-3xl text-tide-deep">
-                      {formatPKR(lowest)}
+                    <p className="mt-2 font-serif text-2xl text-tide-deep sm:text-3xl">
+                      <span className="whitespace-nowrap">{formatPKR(lowest)}</span>
                       <span className="text-cocoa/30"> – </span>
-                      {formatPKR(highest)}
+                      <span className="whitespace-nowrap">{formatPKR(highest)}</span>
                     </p>
                     <p className="mt-2 text-xs leading-relaxed text-cocoa/55">
                       {AGENCIES.length} operators · {allTiers.length} packages listed

@@ -264,7 +264,7 @@ function MobileRow({
         <span className="min-w-0">{link.label}</span>
       </span>
       <span
-        className={`text-[0.63rem] leading-snug font-semibold ${active ? "text-cocoa/70" : "text-cocoa/55"}`}
+        className={`text-[0.68rem] leading-snug font-semibold ${active ? "text-cocoa/70" : "text-cocoa/55"}`}
       >
         {link.description}
       </span>
@@ -361,7 +361,7 @@ className={`flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-bold t
                   onNavigate={() => setOpen(false)}
                 />
               ))}
-              <p className="mt-1 border-t border-sun/30 px-3 pt-2.5 pb-1 text-[0.6rem] font-extrabold tracking-[0.18em] text-ember-deep/80 uppercase">
+              <p className="mt-1 border-t border-sun/30 px-3 pt-2.5 pb-1 text-[0.68rem] font-extrabold tracking-[0.18em] text-ember-deep/80 uppercase">
                 Also on NIYYAH
               </p>
               <DropdownRow
@@ -413,7 +413,7 @@ export function SiteHeader() {
             <span className="block font-serif text-base font-bold tracking-tight text-cocoa">
               NIYYAH
             </span>
-            <span className="block text-[0.62rem] font-extrabold tracking-[0.2em] text-ember-deep uppercase">
+            <span className="block text-[0.68rem] font-extrabold tracking-[0.2em] text-ember-deep uppercase">
               Save · Intend · Arrive
             </span>
           </span>
@@ -485,7 +485,7 @@ export function SiteHeader() {
             >
               {MOBILE_GROUPS.map((group) => (
                 <Fragment key={group.label}>
-                  <p className="col-span-2 pt-3 text-[0.62rem] font-extrabold tracking-[0.2em] text-ember-deep uppercase first:pt-1">
+                  <p className="col-span-2 pt-3 text-[0.68rem] font-extrabold tracking-[0.2em] text-ember-deep uppercase first:pt-1">
                     {group.label}
                   </p>
                   {group.links.map((link) => (

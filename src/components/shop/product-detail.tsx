@@ -20,13 +20,13 @@ export function ProductDetail({ product }: { product: Product }) {
       <div className="pointer-events-none absolute inset-0 -z-10 bg-white" />
 
       <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
-        <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground">
-          <Link href="/" className="inline-flex items-center gap-1 hover:text-forest">
+        <nav aria-label="Breadcrumb" className="-my-2 flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground">
+          <Link href="/" className="inline-flex min-h-8 items-center gap-1 py-2 hover:text-forest">
             <Home className="size-3.5" aria-hidden="true" />
             Home
           </Link>
           <ChevronRight className="size-3" aria-hidden="true" />
-          <Link href="/shop" className="hover:text-forest">
+          <Link href="/shop" className="inline-flex min-h-8 items-center py-2 hover:text-forest">
             Shop
           </Link>
           <ChevronRight className="size-3" aria-hidden="true" />

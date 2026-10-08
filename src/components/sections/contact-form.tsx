@@ -149,7 +149,7 @@ export function ContactForm() {
       <div className="flex items-start gap-2 text-xs text-muted-foreground">
         <Phone className="mt-0.5 size-3.5 shrink-0 text-forest" aria-hidden="true" />
         Prefer talking? Call{" "}
-        <a href="tel:+923001234567" className="font-semibold text-forest underline">
+        <a href="tel:+923001234567" className="inline-block py-1.5 font-semibold text-forest underline">
           +92 300 123 4567
         </a>{" "}
         — Mon–Sat, 10:00–20:00.
@@ -157,7 +157,7 @@ export function ContactForm() {
       <p className="flex items-start gap-2 text-xs text-muted-foreground">
         <Mail className="mt-0.5 size-3.5 shrink-0 text-forest" aria-hidden="true" />
         Or email{" "}
-        <a href="mailto:orders@niyyah.pk" className="font-semibold text-forest underline">
+        <a href="mailto:orders@niyyah.pk" className="inline-block py-2.5 font-semibold text-forest underline">
           orders@niyyah.pk
         </a>
       </p>

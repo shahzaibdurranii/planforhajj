@@ -33,10 +33,10 @@ export function PageHero({ eyebrow, title, intro, image, alt, current }: PageHer
 
       <div className="relative mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal y={12}>
-          <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 text-xs text-white/70">
+          <nav aria-label="Breadcrumb" className="-my-2 flex items-center gap-1.5 text-xs text-white/70">
             <Link
               href="/"
-              className="inline-flex items-center gap-1.5 transition-colors hover:text-sun"
+              className="inline-flex min-h-9 items-center gap-1.5 px-1 py-2 transition-colors hover:text-sun"
             >
               <Home className="size-3.5" aria-hidden="true" />
               Home

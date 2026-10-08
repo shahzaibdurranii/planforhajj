@@ -30,7 +30,7 @@ export function Shop() {
                   <TabsTrigger
                     key={option.id}
                     value={option.id}
-                    className="rounded-full px-4 py-2 text-sm data-active:bg-forest data-active:text-white"
+                    className="min-h-9 rounded-full px-4 py-2.5 text-sm data-active:bg-forest data-active:text-white"
                   >
                     {option.label}
                   </TabsTrigger>
